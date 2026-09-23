@@ -77,47 +77,51 @@
 
 ## :gem: 功能速览
 
-### 随时随地与您的同事共享内部文档
+### 随时随地共享内部文档
 
-通过集中式的文档系统部署，企业资料不用分散在每个部门、每位员工的手里。 员工现在可以随时随地通过手机、平板和电脑安全地访问企业最新资料， 并与其他同事实时分享在线文档的最新版本，再也不必低效、不安全的将内部资料在聊天软件里传来传去了。
+`高效协同` `大小屏幕适配`
 
-![image](https://github.com/ekbcloud/xpan-docker/assets/77321546/b7c68954-ec67-4275-872e-c720b9565b04)
+集中式的文档系统部署，企业资料不用分散在每个部门、每位员工的手里。打破部门信息孤岛。员工可通过手机、平板和电脑随时安全访问最新资料，实时获取最新版本，告别聊天软件中混乱低效的反复传输。
 
-### 百余种文件格式的在线预览
+![image](https://raw.githubusercontent.com/ekbcloud/xpan-docker/main/images/multiple-devices.png)
 
-无需下载，支持PDF/Word/Excel/PPT等主流Office办公文档以及图片/视频/文本/代码文件等百余种文件格式的在线预览；支持STL/OBJ/IGS等十几种三维模型专业格式的在线预览；极大降低了因员工下载资料导致的安全泄密事故。
+### 百余种格式极速在线预览
 
-![image](https://github.com/ekbcloud/xpan-docker/assets/77321546/beb71687-f253-43a7-b18c-083d99284a59)
+`原画预览` `免下载`
 
-### AD/LDAP/企微/钉钉/飞书/SSO单点登录
+无需下载即可在线查看 PDF/Word/Excel/PPT 等主流办公文档，更支持STL/OBJ/IGS/STEP等十余种3D专业模型，从源头降低资料下载导致的安全泄密风险。
 
-支持对接Windows域控（ Active Directory）和 OpenLDAP 身份认证协议；支持接入泛微/蓝凌/致远等内网OA平台的OAuth2账号认证体系，大大简化了企业账号管理的负担；与国内主流的腾讯企业微信、钉钉、飞书实现一站式集成，打通账号体系，实现扫码免密登录， 工作台入口页面无缝集成，用户操作体验更佳；微盘/钉盘的私有替代版；
+![image](https://raw.githubusercontent.com/ekbcloud/xpan-docker/main/images/file-preview.png)
 
-![image](https://github.com/ekbcloud/xpan-docker/assets/77321546/6fbfbed5-a1a6-4d46-901f-b0214ca5f943)
+### 无缝对接企微/钉钉/飞书/微软域控
 
-### 创建具有时效性的临时分享链接
+`单点登录` `多账号融合`
 
-一键开启资料的即时分享，无需复杂权限配置；逾期自动失效，零管理成本； 可创建仅限局域网使用的私有链接，也可通过专用端口隔离技术，发布互联网安全访问链接， 与企业外的合作伙伴或客户共享资料，无需创建账号，密码或邮箱验证登录。
+全面打通Windows域控、OpenLDAP、泛微/蓝凌/致远OA以及企微/钉钉/飞书/微软Azure账号体系。实现扫码免密登录与工作台无缝嵌入，是微盘/钉盘绝佳的私有化替代方案。
 
-![image](https://github.com/ekbcloud/xpan-docker/assets/77321546/fee88307-5ac0-44ea-a466-7f5516d87385)
+![image](https://raw.githubusercontent.com/ekbcloud/xpan-docker/main/images/dingtalk-wecom.png)
 
-### 强大的企业级内容搜索引擎
+### 创建具有时效性的文件收集链接
 
-可通过关键词快速查找目录及文件； 像搜索引擎一样检索企业内部的资料正文； 集成强大的权限系统，自动过滤未授权搜索结果，大大提升了资料检索的效率，并保障了数据安全性。
+`链接分享` `文件收集`
 
-![fts](https://github.com/user-attachments/assets/e4d66fb4-4234-4a08-873a-daf700387d77)
+告别繁杂的权限申请，一键开启资料分享，链接发微信群访问时自动应用默认权限，可为少数账号单独配置高权限；逾期自动失效，历史链接随时重置。零管理成本，适用于企业内部快速收集资料、短期分享资料等场景。
 
+![image](https://raw.githubusercontent.com/ekbcloud/xpan-docker/main/images/inshare.png)
 
-### 与您的同事在线互动讨论
-在线浏览文档的时候直接发表自己的意见建议，@其他同事 进行讨论互动， 文档和讨论一体化管理，不必再分散在QQ/微信/邮箱等多处，大幅提升了用户讨论的效率和体验。
-![image](https://github.com/user-attachments/assets/f0e96c81-3f5e-4c06-858f-108885e22fc7)
+### 自建企业对外资料门户
 
-### 文件版本快照副本
-系统可以保存同一份文件的多个副本，不必再通过修改文件名的方式来存放多个副本； 随时翻阅某个历史版本，或恢复指定历史版本副本；
-![image](https://github.com/user-attachments/assets/0bea92d1-3291-44e2-b429-e77d5c396fda)
+`文件外发` `端口级流量隔离`
 
-### 数字水印防范数据泄露风险
-在线预览文档时将会在文档界面呈现登录账号ID等信息的数字水印， 可用于增强用户保密意识并防范因用户截图传播文档造成的信息泄露风险。
+与企业外部的客户、合作伙伴、经销商、门店加盟商等用户实现安全高效的文件外发和协作，无需创建内部账号。内外网共用一套系统，免去繁琐的文件摆渡、多版本同步。通过专用端口物理隔离流量，对外发布带密码或邮箱白名单的安全链接。
 
-![image](https://github.com/user-attachments/assets/a32f407b-b543-4c6f-8945-ed881b90cd94)
+![image](https://raw.githubusercontent.com/ekbcloud/xpan-docker/main/images/pubshare.png)
+
+### 毫秒级文档搜索，权限精准过滤
+
+`文档搜索` `权限感知`
+
+如同百度谷歌必应的极致搜索体验，面对企业文档知识库存储的海量文档，毫秒检索返回。不仅支持文件及目录名称多关键词检索，更支持文档正文的检索。底层深度集成权限控制引擎，越权文件自动过滤，高效与安全并存。
+
+![image](https://raw.githubusercontent.com/ekbcloud/xpan-docker/main/images/entsearch.gif)
 
